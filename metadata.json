@@ -1,0 +1,5 @@
+{
+  "name": "Vectorify",
+  "description": "Convert raster images to SVG vectors instantly using AI.",
+  "requestFramePermissions": []
+}
